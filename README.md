@@ -16,7 +16,7 @@ Live-action, comic and AI dramas (AI 短剧).
 <a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/M4St3r0/hongguo-downloader?style=for-the-badge&label=Version&color=FFB547&labelColor=2B2724" alt="Latest version"></a>
 <a href="https://hongguodownloader.com"><img src="https://img.shields.io/badge/hongguodownloader.com-2B2724?style=for-the-badge" alt="Website: hongguodownloader.com"></a>
 
-<sub><b>Version 2.0.17</b> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; Free: 2 new series a day &nbsp;·&nbsp; No account &nbsp;·&nbsp; No admin rights &nbsp;·&nbsp; <a href="https://hongguodownloader.com/zh/">中文</a></sub>
+<sub><b>Version 2.0.18</b> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; Free: 2 new series a day &nbsp;·&nbsp; No account &nbsp;·&nbsp; No admin rights &nbsp;·&nbsp; <a href="https://hongguodownloader.com/zh/">中文</a></sub>
 
 <br><br>
 
