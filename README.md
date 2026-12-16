@@ -12,15 +12,15 @@ Live-action, comic and AI dramas (AI 短剧).
 
 <br>
 
-<a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe"><img src="https://img.shields.io/badge/Download%20free%20for%20Windows-181.2%20MB-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download free for Windows, 181.2 MB"></a>
+<a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe"><img src="https://img.shields.io/badge/Download%20free%20for%20Windows-181.4%20MB-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download free for Windows, 181.4 MB"></a>
 <a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/M4St3r0/hongguo-downloader?style=for-the-badge&label=Version&color=FFB547&labelColor=2B2724" alt="Latest version"></a>
 <a href="https://hongguodownloader.com"><img src="https://img.shields.io/badge/hongguodownloader.com-2B2724?style=for-the-badge" alt="Website: hongguodownloader.com"></a>
 
-<sub><b>Version 2.0.21</b> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; Free: 2 new series a day &nbsp;·&nbsp; No account &nbsp;·&nbsp; No admin rights &nbsp;·&nbsp; <a href="https://hongguodownloader.com/zh/">中文</a></sub>
+<sub><b>Version 2.0.22</b> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; Free: 2 new series a day &nbsp;·&nbsp; No account &nbsp;·&nbsp; No admin rights &nbsp;·&nbsp; <a href="https://hongguodownloader.com/zh/">中文</a></sub>
 
 <br><br>
 
-<a href="https://hongguodownloader.com"><img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/hero.jpg" width="100%" alt="Hongguo Downloader 2.0 for Windows 10 and 11: the Browse page with real 红果 drama covers"></a>
+<a href="https://hongguodownloader.com"><img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/hero.jpg" width="100%" alt="Hongguo Downloader 2.0.22 for Windows 10 and 11: the Browse page with real 红果 drama covers and their Ongoing and Season 2 soon tabs"></a>
 
 </div>
 
@@ -53,7 +53,7 @@ Live-action, comic and AI dramas (AI 短剧).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/browse-dark.webp">
-  <img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/browse-light.webp" width="100%" alt="The Browse page: a search box at the top, filter pills, and a grid of real 红果 drama covers with their ratings, beside the left panel with Browse, Ranking, New, Link, Downloads and Library">
+  <img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/browse-light.webp" width="100%" alt="The Browse page showing ongoing dramas: a search box at the top, the Catalog tabs, filter pills with Ongoing picked, and a grid of real 红果 drama covers with their ratings and tabs such as Ongoing · Daily, Ongoing · Weekly and Season 2 soon, beside the left panel with Browse, Ranking, New, Link, Downloads and Library">
 </picture>
 
 - **Filters:** genre (Live action, Comic drama, AI drama), theme, setting and background, sort (Recommended, Newest, Hottest, Most saved), audience and release time.
@@ -90,7 +90,7 @@ Got a link from a friend? Open **Link**, paste it and press **Find series**. *"P
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/series-dark.webp">
-  <img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/series-light.webp" width="100%" alt="The series window over Browse: the drama's cover, tags and story, its seasons with Download all 3 seasons, Play, the sizes for each quality, the episode picker with every episode selected, the save folder and the Download button">
+  <img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/series-light.webp" width="100%" alt="The series window over Browse: the drama's cover, Ongoing · Daily and Season 2 soon, a box saying Season 2 is announced and new episodes usually come every day around 9:00 AM, its tags and story, its seasons with S2 · Soon, Play, the sizes for each quality, the episode picker with every episode selected, the save folder and the Download button">
 </picture>
 
 - **Every season** of a series in one place, with one button for all of them, such as *Download all 3 seasons*. A season that's announced but not out yet shows *Soon*.
@@ -114,7 +114,7 @@ Got a link from a friend? Open **Link**, paste it and press **Find series**. *"P
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/library-dark.webp">
-  <img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/library-light.webp" width="100%" alt="The Library page: All downloads and New seasons tabs, and the covers of downloaded dramas with their episode counts and sizes">
+  <img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/library-light.webp" width="100%" alt="The Library page: All downloads, New seasons and New episodes tabs, and the covers of downloaded dramas with their episode counts and sizes; ongoing dramas show a red count of their new episodes">
 </picture>
 
 - **Play** and **Open folder** on every cover. Downloaded episodes play straight from your PC, with no internet.
@@ -190,7 +190,7 @@ Got a link from a friend? Open **Link**, paste it and press **Find series**. *"P
 
 | | | |
 |:-:|:--|:--|
-| **1** | **Install** | [Download Setup](https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe) (181.2 MB) and run it. It installs for your Windows account, with no administrator rights, and opens the app. |
+| **1** | **Install** | [Download Setup](https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe) (181.4 MB) and run it. It installs for your Windows account, with no administrator rights, and opens the app. |
 | **2** | **Find a drama** | Browse with filters, search by title, check Ranking or New, or paste a share link into Link. |
 | **3** | **Pick episodes and quality** | Every episode starts selected. Pick a quality: the window shows how much space it takes. |
 | **4** | **Download and watch** | Every episode saves as an MP4 file (named like `S01E001.mp4`) in `Videos\Hongguo`, one folder per series, and plays in the built-in player, even offline. |
@@ -223,7 +223,7 @@ Got a link from a friend? Open **Link**, paste it and press **Find series**. *"P
 ## 💻 Requirements
 
 - **Windows 10** (version 2004 or newer) or **Windows 11**, 64-bit
-- **Setup is 181.2 MB**, installs for your Windows user and needs no administrator rights
+- **Setup is 181.4 MB**, installs for your Windows user and needs no administrator rights
 - **Nothing else to install:** Setup brings everything the app needs, with no emulator and no account
 - **An internet connection** to browse and download. Downloaded episodes play offline.
 
@@ -294,7 +294,7 @@ No. Hongguo Downloader is an independent app made by FireCode LLC, not affiliate
 
 <div align="center">
 
-<a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe"><img src="https://img.shields.io/badge/Download%20free%20for%20Windows-181.2%20MB-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download free for Windows, 181.2 MB"></a>
+<a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe"><img src="https://img.shields.io/badge/Download%20free%20for%20Windows-181.4%20MB-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download free for Windows, 181.4 MB"></a>
 
 <a href="https://hongguodownloader.com">Website</a> &nbsp;·&nbsp; <a href="https://hongguodownloader.com/whatsnew/">What's new</a> &nbsp;·&nbsp; <a href="https://hongguodownloader.com/blog/">Guides</a> &nbsp;·&nbsp; <a href="https://hongguodownloader.com/zh/">中文</a> &nbsp;·&nbsp; <a href="https://t.me/HongguoDownloaderBot">Telegram</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@hongguodownloader">YouTube</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/hongguodownloader/">Facebook</a>
 
