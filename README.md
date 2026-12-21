@@ -12,11 +12,11 @@ Live-action, comic and AI dramas (AI 短剧).
 
 <br>
 
-<a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe"><img src="https://img.shields.io/badge/Download%20free%20for%20Windows-181.5%20MB-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download free for Windows, 181.5 MB"></a>
+<a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe"><img src="https://img.shields.io/badge/Download%20free%20for%20Windows-181.7%20MB-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download free for Windows, 181.7 MB"></a>
 <a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest"><img src="https://img.shields.io/github/v/release/M4St3r0/hongguo-downloader?style=for-the-badge&label=Version&color=FFB547&labelColor=2B2724" alt="Latest version"></a>
 <a href="https://hongguodownloader.com"><img src="https://img.shields.io/badge/hongguodownloader.com-2B2724?style=for-the-badge" alt="Website: hongguodownloader.com"></a>
 
-<sub><b>Version 2.0.24</b> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; Free: 2 new series a day &nbsp;·&nbsp; No account &nbsp;·&nbsp; No admin rights &nbsp;·&nbsp; <a href="https://hongguodownloader.com/zh/">中文</a></sub>
+<sub><b>Version 2.0.25</b> &nbsp;·&nbsp; Windows 10 and 11 (64-bit) &nbsp;·&nbsp; Free: 2 new series a day &nbsp;·&nbsp; No account &nbsp;·&nbsp; No admin rights &nbsp;·&nbsp; <a href="https://hongguodownloader.com/zh/">中文</a></sub>
 
 <br><br>
 
@@ -39,7 +39,7 @@ Live-action, comic and AI dramas (AI 短剧).
 - 📚 **Your Library:** Play and Open folder on every cover, episodes that play straight from your PC with no internet, **Merge** a drama into one file or **Convert** it to H.264, the new seasons of your dramas, and Select to delete several at once.
 - ▶️ **A built-in player** right in the app window.
 - 🎁 **Try it free:** 2 new series a day, and watch the first 5 episodes of every series.
-- 💳 **Buy in the app** by card, PayPal, Google Pay or crypto. Your new key goes in by itself.
+- 💳 **Buy in the app** by card, Binance Pay or USDT on TRON. Unlimited downloads turn on by themselves.
 - 💾 **Save to a network drive (NAS)**, with the drive's own free space.
 - 🔄 **It updates itself**, and you can report a bug from Settings › Help in one click.
 
@@ -140,13 +140,13 @@ Got a link from a friend? Open **Link**, paste it and press **Find series**. *"P
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/account-dark.webp">
-  <img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/account-light.webp" width="100%" alt="The Account pop-up on the free plan: today's free series count and when it resets, a box to activate a key, and the Monthly, Yearly and Lifetime plans">
+  <img src="https://raw.githubusercontent.com/M4St3r0/hongguo-downloader/main/assets/v2/account-light.webp" width="100%" alt="The Account pop-up on the free plan: today's free series count and when it resets, the Monthly, Yearly and Lifetime plans with Continue, and a box to activate a key">
 </picture>
 
 - **Today's free count** and when it resets, in your own time.
-- **Activate a key**, or **buy one right in the app**: checkout opens in your browser and the app never sees your card. Once the payment goes through, the app activates by itself.
+- **Activate a key**, or **buy a plan right in the app** by card, Binance Pay or USDT on TRON. Card payments finish on a secure page in your browser, and the app never sees your card. Once you've paid, unlimited downloads turn on by themselves.
 - **Manage subscription** emails you a secure link to update your card, see invoices or cancel.
-- **New PC?** Enter your key there and choose *Move to this PC*. A key can move once every 7 days.
+- **New PC?** Enter your key there and choose *Move to this PC*. A key can move once every 7 days, up to 4 times a year.
 
 <br>
 
@@ -190,7 +190,7 @@ Got a link from a friend? Open **Link**, paste it and press **Find series**. *"P
 
 | | | |
 |:-:|:--|:--|
-| **1** | **Install** | [Download Setup](https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe) (181.5 MB) and run it. It installs for your Windows account, with no administrator rights, and opens the app. |
+| **1** | **Install** | [Download Setup](https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe) (181.7 MB) and run it. It installs for your Windows account, with no administrator rights, and opens the app. |
 | **2** | **Find a drama** | Browse with filters, search by title, check Ranking or New, or paste a share link into Link. |
 | **3** | **Pick episodes and quality** | Every episode starts selected. Pick a quality: the window shows how much space it takes. |
 | **4** | **Download and watch** | Every episode saves as an MP4 file (named like `S01E001.mp4`) in `Videos\Hongguo`, one folder per series, and plays in the built-in player, even offline. |
@@ -206,7 +206,7 @@ Got a link from a friend? Open **Link**, paste it and press **Find series**. *"P
 | **Watch in the player** | Episodes 1 to 5 of every series | Every episode | Every episode | Every episode |
 | **Good to know** | No card, no account | Cancel any time | About $2.50 a month, save 75% vs Monthly | For the life of the product |
 
-<sub>Prices in US dollars. Pay by card, PayPal, Google Pay or crypto. On the free plan each season counts as its own series, a series you started stays free to finish, and the count resets every day at 00:00 UTC. One key works on one PC at a time: move it to a new PC yourself, once every 7 days. Monthly and Yearly renew until you cancel. All sales are final, except where the law requires a refund (<a href="https://hongguodownloader.com/refund-policy/">refund policy</a> · <a href="https://hongguodownloader.com/terms/">terms</a> · <a href="https://hongguodownloader.com/privacy/">privacy</a>).</sub>
+<sub>Prices in US dollars. Pay by card, Binance Pay or USDT on TRON. On the free plan each season counts as its own series, a series you started stays free to finish, and the count resets every day at 00:00 UTC. One key works on one PC at a time: move it to a new PC yourself, once every 7 days, up to 4 times a year. Monthly and Yearly renew until you cancel. All sales are final, except where the law requires a refund (<a href="https://hongguodownloader.com/refund-policy/">refund policy</a> · <a href="https://hongguodownloader.com/terms/">terms</a> · <a href="https://hongguodownloader.com/privacy/">privacy</a>).</sub>
 
 <p align="center"><a href="https://hongguodownloader.com/#pricing"><img src="https://img.shields.io/badge/See%20plans-hongguodownloader.com-F4641A?style=for-the-badge&labelColor=D42A22" alt="See plans on hongguodownloader.com"></a></p>
 
@@ -223,7 +223,7 @@ Got a link from a friend? Open **Link**, paste it and press **Find series**. *"P
 ## 💻 Requirements
 
 - **Windows 10** (version 2004 or newer) or **Windows 11**, 64-bit
-- **Setup is 181.5 MB**, installs for your Windows user and needs no administrator rights
+- **Setup is 181.7 MB**, installs for your Windows user and needs no administrator rights
 - **Nothing else to install:** Setup brings everything the app needs, with no emulator and no account
 - **An internet connection** to browse and download. Downloaded episodes play offline.
 
@@ -294,7 +294,7 @@ No. Hongguo Downloader is an independent app made by FireCode LLC, not affiliate
 
 <div align="center">
 
-<a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe"><img src="https://img.shields.io/badge/Download%20free%20for%20Windows-181.5%20MB-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download free for Windows, 181.5 MB"></a>
+<a href="https://github.com/M4St3r0/hongguo-downloader/releases/latest/download/HongguoDownloader-Setup.exe"><img src="https://img.shields.io/badge/Download%20free%20for%20Windows-181.7%20MB-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download free for Windows, 181.7 MB"></a>
 
 <a href="https://hongguodownloader.com">Website</a> &nbsp;·&nbsp; <a href="https://hongguodownloader.com/whatsnew/">What's new</a> &nbsp;·&nbsp; <a href="https://hongguodownloader.com/blog/">Guides</a> &nbsp;·&nbsp; <a href="https://hongguodownloader.com/zh/">中文</a> &nbsp;·&nbsp; <a href="https://t.me/HongguoDownloaderBot">Telegram</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@hongguodownloader">YouTube</a> &nbsp;·&nbsp; <a href="https://www.facebook.com/hongguodownloader/">Facebook</a>
 
